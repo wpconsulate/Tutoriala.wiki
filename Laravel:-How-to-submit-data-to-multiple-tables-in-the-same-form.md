@@ -15,6 +15,10 @@ I have 2 tables: listings and listings_specifications
 
 I need to select the specifications (checkboxes) on the same form with which I add a listing. I have created all the forms, views, models, controllers but I think I got some logic wrong.
 
-**Listing.php model **
+**Listing.php model**
 
-`protected $table = 'listings';`
+
+
+**Specification.php model**
+
+`protected $table = 'listings_specifications';`
